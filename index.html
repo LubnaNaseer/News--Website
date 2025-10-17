@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DailyNews</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">DailyNews</div>
+
+      <!-- Toggle Menu (CSS only) -->
+      <input type="checkbox" id="menu-toggle" />
+      <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">World</a></li>
+        <li><a href="#">Technology</a></li>
+        <li><a href="#">Sports</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="news-ticker">
+      <p>Breaking News: Pakistan wins cricket series | SpaceX launches new rocket | Apple releases new iPhone 15 | Rain expected in Karachi tomorrow</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="news-section">
+      <h2>Latest News</h2>
+
+      <div class="news-cards">
+        <!-- CARD 1 -->
+        <div class="card">
+          <img src="./download.jpg" alt="News 1" />
+          <h3>📰 Government Launches New Digital Learning Program</h3>
+          <p>
+            The Ministry of Education announced a new Digital Learning Program aimed at modernizing classrooms across Pakistan.
+            <span class="more-text">
+              The program provides tablets, online lessons, and free access to e-books for students in grades 6–10.
+            </span>
+          </p>
+          <button class="read-more" onclick="toggleRead(this)">Read More</button>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="card">
+          <img src="./images.jpg" alt="News 2" />
+          <h3>Pakistan dispatches 100 tonnes of food and medical supplies to Gaza</h3>
+          <p>
+            Pakistan has dispatched a 100-tonne relief consignment to Gaza containing canned food, dry milk, and medicines.
+            <span class="more-text">
+              The shipment was organized by NDMA in collaboration with Alkhidmat Foundation to support families facing shortages.
+            </span>
+          </p>
+          <button class="read-more" onclick="toggleRead(this)">Read More</button>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="card">
+          <img src="./do2.jpg" alt="News 3" />
+          <h3>📊 Pakistan Inflation Hits 5.6% in October 2025</h3>
+          <p>
+            Pakistan’s inflation continues to rise, reaching 5.6% in October 2025, driven mainly by food and fuel costs.
+            <span class="more-text">
+              The Sensitive Price Index recorded a 0.56% weekly increase, showing persistent price pressure nationwide.
+            </span>
+          </p>
+          <button class="read-more" onclick="toggleRead(this)">Read More</button>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="card">
+          <img src="./spec.jpg" alt="News 4" />
+          <h3>🇵🇰 PM Sends Aid to Gaza Amid Crisis</h3>
+          <p>
+            The Prime Minister of Pakistan has personally overseen the dispatch of humanitarian aid to Gaza.
+            <span class="more-text">
+              The aid includes food, medicines, and essential items, coordinated through NDMA and NGOs to reach families in need.
+            </span>
+          </p>
+          <button class="read-more" onclick="toggleRead(this)">Read More</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="newspaper-section">
+      <h2>From the Papers</h2>
+      <div class="newspaper-articles">
+        <article>
+          <h4>Daily Pakistan</h4>
+          <p>Pakistan sends 100 tonnes of aid to Gaza, including food and medical supplies.</p>
+        </article>
+        <article>
+          <h4>Geo News</h4>
+          <p>Prime Minister ensures proper coordination for Gaza relief packages.</p>
+        </article>
+        <article>
+          <h4>The News International</h4>
+          <p>Flights carrying essential aid leave Pakistan for Gaza under government supervision.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 DailyNews | Created by Lubna</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
